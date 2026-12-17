@@ -1,0 +1,15 @@
+{
+  "run_date": "20261217",
+  "metric_counts": {
+    "price_pressure": 4,
+    "inventory_absorption": 4,
+    "buyer_value_index": 13,
+    "trend_lines": 6,
+    "zip_price_trends": 13,
+    "assessment_ratio": 14,
+    "investor_activity": 14,
+    "flip_detector": 202,
+    "flip_summary": 0,
+    "market_snapshot": 0
+  }
+}
